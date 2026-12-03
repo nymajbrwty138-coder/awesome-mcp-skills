@@ -1,25 +1,41 @@
+<div align="center">
+
 # Awesome MCP Skills
 
-**A curated collection of high-quality, ready-to-use MCP (Model Context Protocol) skills for AI agents.**
+**A curated collection of high-quality, ready-to-use MCP skills for AI agents**
 
-This repository focuses on skills that are actually useful — clean, well-documented, and ready to plug into agent frameworks.
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+[![MCP](https://img.shields.io/badge/Protocol-MCP-7c5cff)](https://modelcontextprotocol.io)
 
-> Goal: Make it easy for anyone to give their AI agents real capabilities without reinventing the wheel.
+</div>
 
 ---
 
-## Ready-to-Use Skills
+### Why this exists
+
+Most MCP examples are either too basic or too messy.  
+This collection prioritizes:
+
+- Clear purpose
+- Good documentation
+- Consistent structure
+- Real-world usefulness
+- Easy installation
+
+---
+
+### Ready-to-Use Skills
 
 | Skill | Description | Status |
 |-------|-------------|--------|
-| **[simple-memory](./skills/simple-memory)** | Persistent key-value memory for agents (`set`, `get`, `list`, `delete`) | ✅ Ready |
+| **[simple-memory](./skills/simple-memory)** | Persistent key-value memory for agents (`set`, `get`, `list`, `delete`) | Ready |
 | web-search | Clean web search capability | Planned |
-| file-system | Safe file operations | Planned |
-| code-executor | Controlled code execution | Planned |
+| file-system | Safe and structured file operations | Planned |
+| code-executor | Controlled code execution environment | Planned |
 
 ---
 
-## Quick Start (Simple Memory)
+### Quick Start — Simple Memory
 
 ```bash
 cd skills/simple-memory
@@ -27,11 +43,11 @@ pip install -r requirements.txt
 python server.py
 ```
 
-Then add it to your MCP client (Claude Desktop, Cursor, etc.).
+Then add it to your MCP client configuration (Claude Desktop, Cursor, etc.).
 
 ---
 
-## Structure
+### Structure
 
 ```text
 awesome-mcp-skills/
@@ -44,20 +60,15 @@ awesome-mcp-skills/
 
 ---
 
-## Why this exists
+### Related Projects
 
-Most MCP examples are either too basic or too messy.  
-This collection prioritizes:
-
-- Clear purpose
-- Good documentation
-- Consistent structure
-- Real-world usefulness
-- Easy installation / usage
+- [mcp-skill-forge](https://github.com/nymajbrwty138-coder/mcp-skill-forge)
+- [skillsmith](https://github.com/nymajbrwty138-coder/skillsmith)
+- [ai-agent-toolkit](https://github.com/nymajbrwty138-coder/ai-agent-toolkit)
 
 ---
 
-## Contributing
+### Contributing
 
 Want to add a skill?
 
@@ -70,18 +81,8 @@ Pull requests are welcome.
 
 ---
 
-## Related Projects
-
-- [mcp-skill-forge](https://github.com/nymajbrwty138-coder/mcp-skill-forge)
-- [skillsmith](https://github.com/nymajbrwty138-coder/skillsmith)
-- [ai-agent-toolkit](https://github.com/nymajbrwty138-coder/ai-agent-toolkit)
-
----
-
-## License
-
-MIT
-
----
+<div align="center">
 
 **Star this repo** if you want more high-quality MCP skills.
+
+</div>
