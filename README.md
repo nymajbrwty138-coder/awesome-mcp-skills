@@ -6,6 +6,7 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![MCP](https://img.shields.io/badge/Protocol-MCP-7c5cff)](https://modelcontextprotocol.io)
+[![Skills](https://img.shields.io/badge/Skills-Ready-22d3ee)](./skills)
 
 </div>
 
@@ -29,7 +30,7 @@ This collection prioritizes:
 | Skill | Description | Status |
 |-------|-------------|--------|
 | **[simple-memory](./skills/simple-memory)** | Persistent key-value memory for agents (`set`, `get`, `list`, `delete`) | Ready |
-| web-search | Clean web search capability | Planned |
+| [web-search](./skills/web-search) | Clean web search capability | Template |
 | file-system | Safe and structured file operations | Planned |
 | code-executor | Controlled code execution environment | Planned |
 
@@ -52,11 +53,23 @@ Then add it to your MCP client configuration (Claude Desktop, Cursor, etc.).
 ```text
 awesome-mcp-skills/
 ├── skills/
-│   └── simple-memory/     ← Fully working example
+│   ├── simple-memory/     ← Fully working example
+│   └── web-search/        ← Template
 ├── templates/             ← Skill templates
-├── examples/
-└── docs/
+├── docs/                  ← Best practices
+└── examples/
 ```
+
+---
+
+### Creating a New Skill
+
+1. Copy `templates/skill-template`
+2. Implement your tools with FastMCP
+3. Write a clear README
+4. Open a Pull Request
+
+See [docs/best-practices.md](./docs/best-practices.md) for guidelines.
 
 ---
 
@@ -65,6 +78,7 @@ awesome-mcp-skills/
 - [mcp-skill-forge](https://github.com/nymajbrwty138-coder/mcp-skill-forge)
 - [skillsmith](https://github.com/nymajbrwty138-coder/skillsmith)
 - [ai-agent-toolkit](https://github.com/nymajbrwty138-coder/ai-agent-toolkit)
+- [neural-prompt-lab](https://github.com/nymajbrwty138-coder/neural-prompt-lab)
 
 ---
 
